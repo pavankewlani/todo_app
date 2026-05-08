@@ -1,0 +1,67 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.list-group-item {
+  transition: 0.2s;
+}
+
+.list-group-item:hover {
+  background-color: #f1f3f5;
+}
+
+
+.skeleton {
+  background: linear-gradient(90deg, #eee, #ddd, #eee);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s infinite;
+  border-radius: 6px;
+}
+
+.skeleton.title {
+  height: 16px;
+  width: 70%;
+}
+
+.skeleton.badge {
+  height: 20px;
+  width: 80px;
+}
+
+.skeleton-btn {
+  width: 35px;
+  height: 20px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #eee, #ddd, #eee);
+  animation: shimmer 1.2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.modal-animate {
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
